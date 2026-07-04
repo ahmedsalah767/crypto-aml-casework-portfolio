@@ -1,0 +1,16 @@
+transaction_id,customer_id,timestamp,direction,amount_usd,asset,counterparty_id,counterparty_risk,channel,country,device_id
+TX-001,C001,2026-06-01T09:00:00Z,incoming,2500,USDT,CP-101,low,bank-transfer,UAE,D-01
+TX-002,C001,2026-06-03T14:00:00Z,outgoing,900,USDT,CP-102,low,on-chain,UAE,D-01
+TX-003,C001,2026-06-10T11:30:00Z,outgoing,1200,USDC,CP-103,low,on-chain,UAE,D-01
+TX-010,C002,2026-06-05T08:00:00Z,incoming,30000,USDT,CP-201,low,bank-transfer,UAE,D-02
+TX-011,C002,2026-06-05T09:00:00Z,outgoing,9500,USDT,CP-202,medium,on-chain,UAE,D-02
+TX-012,C002,2026-06-05T12:00:00Z,outgoing,9700,USDT,CP-203,low,on-chain,UAE,D-02
+TX-013,C002,2026-06-05T16:00:00Z,outgoing,9300,USDT,CP-900,high,on-chain,UAE,D-03
+TX-020,C003,2026-06-08T10:00:00Z,incoming,50000,USDC,CP-301,low,bank-transfer,UAE,D-04
+TX-021,C003,2026-06-08T11:10:00Z,outgoing,48000,USDC,CP-302,medium,on-chain,UAE,D-04
+TX-022,C003,2026-06-12T13:00:00Z,incoming,12000,USDT,CP-303,low,bank-transfer,UAE,D-04
+TX-030,C004,2026-06-02T09:30:00Z,incoming,8000,USDT,CP-401,low,bank-transfer,UAE,D-05
+TX-031,C004,2026-06-16T15:00:00Z,outgoing,3000,USDT,CP-402,low,on-chain,UAE,D-05
+TX-040,C005,2026-06-01T10:00:00Z,incoming,45000,USDT,CP-501,low,bank-transfer,UAE,D-06
+TX-041,C005,2026-06-10T10:00:00Z,incoming,42000,USDT,CP-502,low,bank-transfer,UAE,D-06
+TX-042,C005,2026-06-20T10:00:00Z,outgoing,18000,USDT,CP-503,medium,on-chain,UAE,D-06

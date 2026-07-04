@@ -1,0 +1,6 @@
+customer_id,customer_type,country,pep,account_status,expected_monthly_volume,source_of_funds_verified,risk_rating
+C001,Individual,UAE,false,Active,15000,true,Low
+C002,Individual,UAE,false,Active,25000,true,Medium
+C003,Business,UAE,false,Active,100000,true,Medium
+C004,Individual,UAE,true,Active,50000,true,High
+C005,Business,UAE,false,Active,30000,false,Medium
